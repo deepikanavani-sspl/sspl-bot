@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>सहकार बोध | Sahakar Bodh - SSPL Knowledge Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', '"Noto Sans Devanagari"', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              sage: {
+                50: '#F4F7F4',
+                100: '#E6EDE6',
+                200: '#D1DDD1',
+                300: '#B0C5B0',
+                400: '#8DAA8E',
+                500: '#6C8E6D',
+                600: '#547355',
+                700: '#435C44',
+                800: '#354836',
+                900: '#2A3A2B',
+                950: '#161F17',
+              },
+            },
+          },
+        },
+      };
+    </script>
+      </head>
+  <body class="bg-sage-50 text-gray-900 font-sans antialiased selection:bg-sage-200 selection:text-sage-900">
+    <div id="root"></div>
+    <script type="module" src="./index.tsx"></script>
+  <script type="module" src="/index.js"></script></body>
+</html>
